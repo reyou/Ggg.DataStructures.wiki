@@ -19,6 +19,6 @@ wtf? [TODO: real life example will come here] I really cannot tell now. Maybe co
 ### Why XYZ (Company)?
 Read their **About Us** page. Visit their **Wikipedia** page. Watch their a couple of **YouTube** videos. Check their **LinkedIn** pages. Then **Google** them. And your are good to go. Should take 1-2 hours at most. 
 
-## How would you push a new technology/platform that you're sure is right?
+### How would you push a new technology/platform that you're sure is right?
 [TODO: real life example will come here]
 
