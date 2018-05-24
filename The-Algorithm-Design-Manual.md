@@ -11,3 +11,5 @@ Below are highlights from the book. Purchase it => [The Algorithm Design Manual]
 An algorithm is the idea behind any reasonable computer program. To be interesting, an algorithm must solve a general, well-specified problem. An algorithmic problem is specified by describing the complete set of instances **it must**
 **work on and of its output after running on one of these instances**. This distinction, between a problem and an instance of a problem, is fundamental.
 
+There are three desirable properties for a good algorithm. We seek **algorithms that are correct and efficient**, while being easy to implement. These goals may not be simultaneously achievable. In industrial settings, any program that seems to give good enough answers **without slowing the application down is often acceptable**, regardless of whether a better algorithm exists. The issue of finding the best possible answer or achieving maximum efficiency usually arises in industry **only after serious performance or legal troubles**.
+
