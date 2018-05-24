@@ -9,4 +9,6 @@
 * [Find max connected component.js](https://gist.github.com/reyou/1528ecd56029c492a3b5dee9c157746d)
 * [find min in binary tree.cpp](https://gist.github.com/reyou/9e75a7d804a53ae8600c86a1e070daba)
 * [find min in binary tree.recursive.cpp](https://gist.github.com/reyou/bff0cc54eff8775a8e75ab241cf1be74)
- 
+* [find the size of the largest shape.js](https://gist.github.com/reyou/203537b23b38425212f45b50c0f4a8a3)
+* [Inorder Successor in a binary search tree.cpp](https://gist.github.com/reyou/5c2b25c8071da7998e12d6998fca6704)
+* [print all permutations of a given string.js](https://gist.github.com/reyou/d301003a04c6607339446ff19eaca289)
