@@ -17,4 +17,4 @@ wtf? [TODO: real life example will come here] I really cannot tell now. Maybe co
 [TODO: real life example will come here]
 
 ### Why XYZ (Company)?
-Read their **About Us** page. Visit their **Wikipedia **page. Watch their a couple of **YouTube **videos. Check their **LinkedIn **pages. Then **Google **them. And your are good to go. Should take 1-2 hours at most. 
+Read their **About Us** page. Visit their **Wikipedia** page. Watch their a couple of **YouTube** videos. Check their **LinkedIn** pages. Then **Google** them. And your are good to go. Should take 1-2 hours at most. 
