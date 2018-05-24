@@ -2,4 +2,11 @@
 * [Binary tree traversal - Preorder.txt](https://gist.github.com/reyou/a897b3fc4169fa7205d783574da607ee)
 * [Binary tree-Level Order Traversal.cpp](https://gist.github.com/reyou/0668356a5234085c160378ffdcb6bc12)
 * [Check if a binary tree is.bad.txt](https://gist.github.com/reyou/bc06db282748b5e252fb58d31ac6b825)
+* [Delete a node from Binary Search Tree.cpp](https://gist.github.com/reyou/bc06db282748b5e252fb58d31ac6b825)
+* [Fibonacci-iterative.js](https://gist.github.com/reyou/a9a2941c941457fe7d5f60ee2dea0115)
+* [Fibonacci-recursive.js](https://gist.github.com/reyou/9ea4110c831416cebdc488604383dd9a)
+* [Find height of a binary tree.cpp](https://gist.github.com/reyou/2aff166615885adbfe75a002e0af6660)
+* [Find max connected component.js](https://gist.github.com/reyou/1528ecd56029c492a3b5dee9c157746d)
+* [find min in binary tree.cpp](https://gist.github.com/reyou/9e75a7d804a53ae8600c86a1e070daba)
+* [find min in binary tree.recursive.cpp](https://gist.github.com/reyou/bff0cc54eff8775a8e75ab241cf1be74)
  
