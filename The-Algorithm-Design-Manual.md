@@ -6,3 +6,8 @@ Below are highlights from the book. Purchase it => [The Algorithm Design Manual]
 
 • **Resources** – Good algorithm designers stand on the shoulders of giants. Rather than laboring from scratch to produce a new algorithm for every task, they can figure out what is known about a particular problem. **Rather than**
 **re-implementing popular algorithms from scratch, they seek existing implementations to serve as a starting point**. They are familiar with many classic algorithmic problems, which provide sufficient source material to model most any application.
+
+**What is an algorithm**? An algorithm is a procedure to accomplish a specific task.
+An algorithm is the idea behind any reasonable computer program. To be interesting, an algorithm must solve a general, well-specified problem. An algorithmic problem is specified by describing the complete set of instances **it must**
+**work on and of its output after running on one of these instances**. This distinction, between a problem and an instance of a problem, is fundamental.
+
