@@ -41,4 +41,27 @@ your problem seeks an **“arrangement,” “tour,” “ordering,” or “seq
 #### Subsets 
 Which represent selections from a set of items. For example, **{1,3,4} and {2} are two distinct subsets** of the first four integers. **Order does not matter in subsets** the way it does with permutations, so the **subsets {1,3,4} and {4,3,1} would be considered identical.** We saw subsets arise in the movie scheduling problem. Subsets are likely the object in question whenever your problem seeks a **“cluster,” “collection,” “committee,” “group,” “packaging,” or “selection.**
 
+### Recursive Objects
+Learning to think recursively is learning to look for big things that are made from smaller things of exactly the same type as the big thing. If you think of houses as sets of rooms, then adding or deleting a room still leaves a house behind.
+
+• Permutations – Delete the first element of a permutation of {1,...,n} things and you get a permutation of the remaining n − 1 things. **Permutations are recursive objects**.
+
+• Subsets – Every subset of the elements {1,...,n} contains a subset of {1,...,n − 1} made visible by deleting element n if it is present. **Subsets are recursive objects**.
+
+• Trees – Delete the root of a tree and what do you get? A collection of smaller trees. 
+Delete any leaf of a tree and what do you get? A slightly smaller tree. **Trees are recursive objects**.
+
+• Graphs – Delete any vertex from a graph, and you get a smaller graph. Now divide the vertices of a graph into two groups, left and right. Cut through all edges which span from left to right, and what do you get? Two smaller
+graphs, and a bunch of broken edges. **Graphs are recursive objects**.
+
+• Points – Take a cloud of points, and separate them into two groups by drawing a line. 
+Now you have two smaller clouds of points. **Point sets are recursive objects**.
+
+• Polygons – Inserting any internal chord between two nonadjacent vertices of a simple polygon on n vertices cuts it into two smaller polygons. **Polygons are recursive objects**.
+
+• Strings – Delete the first character from a string, and what do you get? A shorter string. **Strings are recursive objects**.
+
+
+
+
 
