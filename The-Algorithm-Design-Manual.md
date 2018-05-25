@@ -13,3 +13,21 @@ An algorithm is the idea behind any reasonable computer program. To be interesti
 
 There are three desirable properties for a good algorithm. We seek **algorithms that are correct and efficient**, while being easy to implement. These goals may not be simultaneously achievable. In industrial settings, any program that seems to give good enough answers **without slowing the application down is often acceptable**, regardless of whether a better algorithm exists. The issue of finding the best possible answer or achieving maximum efficiency usually arises in industry **only after serious performance or legal troubles**.
 
+The **heart of any algorithm is an idea**. If your idea is not clearly revealed when you express an algorithm, then you are using too low-level a notation to describe it.
+
+[Insertion Sort](https://gist.github.com/reyou/66fdf298849db8b57425770edab6f64d)
+
+An important and honorable technique in algorithm design is to narrow the set of allowable instances until there is a correct and efficient algorithm. For example, we can restrict a **graph problem from general graphs down to trees**, or a geometric problem **from two dimensions down to one**.
+
+### Hunting for counter-examples is a skill worth developing
+1. Think small  
+Amateur algorists tend to draw a big messy instance and then stare at it helplessly. The pros look carefully at several small examples, because they are easier to verify and reason about.
+2. Think exhaustively  
+3. Hunt for the weakness  
+If a proposed algorithm is of the form “always take the biggest” (better known as the greedy algorithm), think about why that might prove to be the wrong thing to do.
+4. Go for a tie 
+A devious (not straightforward, not standard) way to break a greedy heuristic is to provide instances where everything is the same size. Suddenly the heuristic has nothing to base its decision on, and perhaps has the freedom to return something suboptimal as the answer.
+5. Seek extremes  
+Many counter-examples are mixtures of huge and tiny, left and right, few and many, near and far. It is usually easier to verify or reason about extreme examples than more muddled (a confused state) ones.
+
+Searching for counterexamples is the best way to disprove the correctness of a heuristic.
