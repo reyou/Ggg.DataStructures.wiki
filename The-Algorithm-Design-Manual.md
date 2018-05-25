@@ -31,3 +31,14 @@ A devious (not straightforward, not standard) way to break a greedy heuristic is
 Many counter-examples are mixtures of huge and tiny, left and right, few and many, near and far. It is usually easier to verify or reason about extreme examples than more muddled (a confused state) ones.
 
 Searching for counterexamples is the best way to disprove the correctness of a heuristic.
+
+### Combinatorial Objects
+
+#### Permutations 
+Which are arrangements, or orderings, of items. For example, **{1,4,3,2} and {4,3,2,1}** are two distinct permutations of the same set of four integers. Permutations are likely the object in question whenever
+your problem seeks an **“arrangement,” “tour,” “ordering,” or “sequence.”** 
+
+#### Subsets 
+Which represent selections from a set of items. For example, **{1,3,4} and {2} are two distinct subsets** of the first four integers. **Order does not matter in subsets** the way it does with permutations, so the **subsets {1,3,4} and {4,3,1} would be considered identical.** We saw subsets arise in the movie scheduling problem. Subsets are likely the object in question whenever your problem seeks a **“cluster,” “collection,” “committee,” “group,” “packaging,” or “selection.**
+
+
