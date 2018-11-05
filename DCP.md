@@ -99,3 +99,8 @@ For example, [2, 4, 6, 2, 5] should return 13, since we pick 2, 6, and 5.
 Follow-up: Can you do this in O(N) time and constant space?
 ```
 ***
+```
+Implement a job scheduler which takes in a function f and an integer n, 
+and calls f after n milliseconds.
+```
+***
