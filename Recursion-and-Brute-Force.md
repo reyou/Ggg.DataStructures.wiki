@@ -1,3 +1,13 @@
+* Title:	What should I do if I can't get my head around recursion and hence can't learn important algorithms? - Quora
+  * Url:	https://www.quora.com/What-should-I-do-if-I-cant-get-my-head-around-recursion-and-hence-cant-learn-important-algorithms
+
+> **Recursion is like opening a popup window**, and then **in the popup window another popup window** and so on… **until some condition is met with(in) the final popup window**.
+
+> When the condition is met, you take **the value from the final popup window, close it, then (you could but do not have to) take the value from the next (deepest) popup**, and so on, **until all popups are closed**. This is why it is **easy to reverse the String using the recursion**, because you start collecting only when you reach the end of a String.
+
+
+***
+
 * Title:	Wrapping my head around recursion? : learnprogramming
   * Url:	https://www.reddit.com/r/learnprogramming/comments/3dmyap/wrapping_my_head_around_recursion/
 
