@@ -1,3 +1,46 @@
+### Find all subsets of a set using recursion
+
+```
+/*
+abc
+    {}
+    a
+        ab
+            abc
+        ac
+    b
+        bc
+    c
+*/
+
+function subsetprint(text) {
+    let builder = "";
+    subset(builder, text)
+}
+function subset(builder, rem) {
+    console.log("subset: " + builder);
+    if (rem.length == 0) {
+        return;
+    }
+    for (let i = 0; i < rem.length; i++) {
+        subset(builder + rem[i], rem.substring(i + 1));
+    }
+}
+subsetprint("abc")
+```
+```
+subset: 
+subset: a
+subset: ab
+subset: abc
+subset: ac
+subset: b
+subset: bc
+subset: c
+```
+
+***
+
 ### Print All Permutations
 ```
 /* 
