@@ -1,0 +1,35 @@
+* Title:	Wrapping my head around recursion? : learnprogramming
+  * Url:	https://www.reddit.com/r/learnprogramming/comments/3dmyap/wrapping_my_head_around_recursion/
+
+> Imagine you are in a **line of blind folded people**. The person behind you asks you how many people are in front of you. Because you are **blindfolded you have no idea**. So you ask the person **in front of you**. This goes on and on and on. When it gets to the first person they reach out to tap the person in front of them on the shoulder and there is no one there! They realize they **must be the first person in line**. Soon enough **the person in front of you tells you he is 35th in line**, so you know **you are 36th, and the guy who asked you is 37th**.
+
+> This could look like this in code:
+
+````
+whereInLine(person)
+{
+    int position;
+    if(person.personInFront == NULL)
+    {
+        position = 1;
+    }
+    else
+    {
+        position = whereInLine(person.personInFront) + 1;
+    }
+    
+    return position;
+}
+````
+
+***
+
+### Strengths
+1. Wide applicability
+2. Simplicity
+3. Yields reasonable algorithms for some important problems (e.g., **matrix**
+**multiplication**, **sorting**, **searching**, **string matching**)
+### Weaknesses
+1. Rarely yields efficient algorithms
+2. Some brute-force algorithms are unacceptably slow
+3. Not as constructive as some other design techniques
