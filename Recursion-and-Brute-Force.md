@@ -1,3 +1,25 @@
+### Reverse String
+```
+function reverse(text) {
+  let result = explore(text, 0);
+  console.log(result);
+}
+function explore(text, i) {
+  if (i < text.length - 1) {
+    let char = explore(text, i + 1);
+    return char + text[i];
+  }
+  return text[i];
+}
+
+reverse("monday");
+```
+```
+yadnom
+```
+
+***
+
 * Title:	What should I do if I can't get my head around recursion and hence can't learn important algorithms? - Quora
   * Url:	https://www.quora.com/What-should-I-do-if-I-cant-get-my-head-around-recursion-and-hence-cant-learn-important-algorithms
 
