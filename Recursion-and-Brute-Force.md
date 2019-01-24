@@ -1,3 +1,15 @@
+### Classic exhaustive (including every possible element) subset pattern
+````
+void RecSubsets(string soFar, string rest)
+{
+ if (rest.empty())
+cout << soFar << endl;
+ else {
+ RecSubsets(soFar + rest[0], rest.substr(1)); // include first char
+ RecSubsets(soFar, rest.substr(1)); // exclude first char
+ }
+}
+````
 ### Find all subsets of a set using recursion
 
 ```
