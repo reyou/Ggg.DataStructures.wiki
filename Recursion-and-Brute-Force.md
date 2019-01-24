@@ -1,3 +1,21 @@
+### SolveSudoku
+````
+bool SolveSudoku(Grid<int> &grid)
+{
+int row, col;
+
+if (!FindUnassignedLocation(grid, row, col)) return true; // success!
+
+for (int num = 1; num <= 9; num++) { // consider digits 1 to 9
+  if (NoConflicts(grid, row, col, num)) { // if looks promising,
+    grid(row, col) = num; // make tentative assignment
+    if (SolveSudoku(grid)) return true; // recur, if success, yay!
+    grid(row, col) = UNASSIGNED; // failure, unmake & try again
+    }
+  }
+  return false; // this triggers backtracking
+}
+````
 ### Recursive backtracking
 ```
 bool Solve(configuration conf)
