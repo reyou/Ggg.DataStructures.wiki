@@ -1,3 +1,24 @@
+### Recursive backtracking
+```
+bool Solve(configuration conf)
+{
+ if (no more choices) // BASE CASE
+ return (conf is goal state);
+ for (all available choices) {
+ try one choice c;
+ // recursively solve after making choice
+ ok = Solve(conf with choice c made);
+ if (ok)
+ return true;
+ else
+ unmake choice c;
+ }
+ return false; // tried all choices, no soln found
+}
+```
+
+***
+
 ### Classic exhaustive (including every possible element) subset pattern
 ````
 void RecSubsets(string soFar, string rest)
