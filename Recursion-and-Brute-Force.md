@@ -17,6 +17,7 @@ for (int num = 1; num <= 9; num++) { // consider digits 1 to 9
 }
 ````
 ### Recursive backtracking
+Backtracking is an important tool for solving constraint satisfaction problems, such as crosswords, verbal arithmetic, Sudoku, and many other **puzzles**. **It is often the most convenient** (if not the most efficient) technique for parsing, for the **knapsack problem** and other combinatorial optimization problems.
 ```
 bool Solve(configuration conf)
 {
@@ -204,3 +205,5 @@ whereInLine(person)
 1. Rarely yields efficient algorithms
 2. Some brute-force algorithms are unacceptably slow
 3. Not as constructive as some other design techniques
+
+![](https://i.imgur.com/Z6z4QjHg.jpg)
