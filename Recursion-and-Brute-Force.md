@@ -1,3 +1,5 @@
+If we do have an actual tree data structure, backtracking on it is called depth-first tree searching.
+
 ### Backtracking
 
 Suppose the problem statement is to find three numbers whose sum of is 10 among these given numbers (3,2,7,5,6,8). we started with **3+2+7=12 which is greater than 10**. So we **backtrack** (means we move one step back), now added **3+2+5 = 10**. there we go and in this way found the required solution.
