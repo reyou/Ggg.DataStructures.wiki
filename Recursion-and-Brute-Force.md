@@ -1,3 +1,35 @@
+### PrintBinary
+
+````
+function PrintBinary(n) {
+  let builder = "";
+  Resolver(builder, n);
+}
+
+function Resolver(builder, n) {
+  if (builder.length == n) {
+    console.log(builder);
+    return;
+  } else {
+    for (let i = 0; i < 2; i++) {
+      Resolver(builder + i.toString(), n);
+    }
+  }
+}
+
+PrintBinary(3);
+````
+````
+000
+001
+010
+011
+100
+101
+110
+111
+````
+
 ### SolveSudoku
 ````
 bool SolveSudoku(Grid<int> &grid)
