@@ -1,3 +1,7 @@
+### If there is any way to eliminate children (reduce the set of choices), do so!
+
+![](https://i.imgur.com/gzsS2Wh.png)
+
 ### Non-recursive backtracking, using a stack
 
 Backtracking is a rather typical recursive algorithm, and **any recursive algorithm can be rewritten as a stack algorithm**. In fact, that is how your recursive algorithms are translated into machine or assembly language.
