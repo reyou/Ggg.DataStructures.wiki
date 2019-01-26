@@ -1,4 +1,8 @@
-If we do have an actual tree data structure, backtracking on it is called depth-first tree searching.
+### Non-recursive backtracking, using a stack
+
+Backtracking is a rather typical recursive algorithm, and **any recursive algorithm can be rewritten as a stack algorithm**. In fact, that is how your recursive algorithms are translated into machine or assembly language.
+
+If we do have an actual **tree data structure**, **backtracking** on it is **called depth-first tree searching**.
 
 ### Backtracking
 
