@@ -1,3 +1,7 @@
+![](https://i.imgur.com/e1xUeoQ.png)
+
+***
+
 A program is a sequence of statements, with declarations, assignments, conditionals, loops, calls, and returns. 
 
 Programs typically have a nested structure : a statement among the statements in a block within a conditional or a loop may itself be a conditional or a loop. 
