@@ -1,3 +1,9 @@
+### Powers of 2 Table
+
+![](https://i.imgur.com/CEBlxs6.png)
+
+### Concepts
+
 ![](https://i.imgur.com/e1xUeoQ.png)
 
 ***
