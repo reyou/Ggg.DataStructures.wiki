@@ -1,3 +1,6 @@
+### Binary Heaps (Min-Heaps and Max-Heaps)
+The root, is the minimum element in the tree. Each node is smaller than its children. 
+
 ### In-Order Traversal
 In-order traversal means to "visit" (often, print) the **left branch**, then the **current node**, and finally, the **right branch**. When performed on a **binary search tree**, it visits the nodes in **ascending order** (hence the name "in-order").
 
