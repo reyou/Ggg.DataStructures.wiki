@@ -1,3 +1,11 @@
+###  Depth-First Search (DFS)
+
+![](https://i.imgur.com/T8UQG2a.png)
+
+### Breadth-First Search (BFS)
+
+![](https://i.imgur.com/GNPJvK5.png)
+
 ### Binary Heaps (Min-Heaps and Max-Heaps)
 The root, is the minimum element in the tree. Each node is smaller than its children. 
 
