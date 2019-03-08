@@ -1,3 +1,15 @@
+### Power of N
+```
+function power(x, n) {
+  if (n == 0) {
+    return 1;
+  }
+  return x * power(x, n - 1);
+}
+
+console.log(power(2, 8));
+```
+
 ### If there is any way to eliminate children (reduce the set of choices), do so!
 
 ![](https://i.imgur.com/gzsS2Wh.png)
