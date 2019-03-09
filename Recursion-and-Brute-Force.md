@@ -173,19 +173,24 @@ abc
         cb
             cba
 */
-function permute(text) {
-  permute2("", text);
+function permute(str) {
+  permute2("", str);
 }
-function permute2(builder, remaining) {
-  if (remaining.length != 0) {
-    for (let i = 0; i < remaining.length; i++) {
-      let rem = remaining.substring(0, i) + remaining.substring(i + 1);
-      permute2(builder + remaining[i], rem);
-    }
-  } else {
+function permute2(builder, rem) {
+  if (rem.length == 0) {
     console.log(builder);
+    return;
+  }
+  for (let i = 0; i < rem.length; i++) {
+    // abc -> bc -> c
+    rem2 = rem.substring(0, i) + rem.substring(i + 1);
+    // "" + [[a]bc]
+    let builder2 = builder + rem.substring(i, i + 1);
+    // ("a","bc")
+    permute2(builder2, rem2);
   }
 }
+
 permute("abc");
 ```
 ```
