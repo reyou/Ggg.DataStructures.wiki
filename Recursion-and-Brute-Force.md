@@ -209,24 +209,26 @@ abc
             cba
 */
 function permute(str) {
-  permute2("", str);
+  return permute2("", str, []);
 }
-function permute2(builder, rem) {
+function permute2(builder, rem, results) {
   if (rem.length == 0) {
-    console.log(builder);
-    return;
+    results.push(builder);
+    return results;
   }
   for (let i = 0; i < rem.length; i++) {
     // abc -> bc -> c
-    rem2 = rem.substring(0, i) + rem.substring(i + 1);
+    let rem2 = rem.substring(0, i) + rem.substring(i + 1);
     // "" + [[a]bc]
     let builder2 = builder + rem.substring(i, i + 1);
     // ("a","bc")
-    permute2(builder2, rem2);
+    permute2(builder2, rem2, results);
   }
+  return results;
 }
 
-permute("abc");
+let results = permute("abc");
+console.log(results);
 ```
 ```
 abc
