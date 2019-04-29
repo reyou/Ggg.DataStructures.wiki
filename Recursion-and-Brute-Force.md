@@ -1,3 +1,18 @@
+### Closest Binary Search Tree Value
+If you feel there is a recursion in the problem, first figure out base case of the function.
+
+```
+var closestValue = function(root, target) {
+    var child = target < root.val ? root.left : root.right;
+    
+    if (!child) return root.val;
+    
+    var closest = closestValue(child, target);
+    
+    return Math.abs(closest - target) < Math.abs(root.val - target) ? closest : root.val;
+};
+```
+
 ### Target Sum
 ```
 /**
