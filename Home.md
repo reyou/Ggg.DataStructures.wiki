@@ -1,3 +1,9 @@
+### Tips
+
+* Can you divide problem into smaller ones by dividing into 2? (Binary search)
+* Can you use cache? (Dynamic Programming)
+* Can you use HashMap?
+
 ### Powers of 2 Table
 
 ![](https://i.imgur.com/CEBlxs6.png)
