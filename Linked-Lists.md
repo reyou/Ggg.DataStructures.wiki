@@ -2,6 +2,8 @@
 * Title:	Solving Algorithmic Problems: Find a Duplicate in an Array
   * Url:	https://medium.com/solvingalgo/solving-algorithmic-problems-find-a-duplicate-in-an-array-3d9edad5ad41
 
+![](https://cdn-images-1.medium.com/max/800/1*cknnmTzcpaHRwgKrBB9A-A.png)
+
 ```
 var findDuplicate = function(nums) {
     if(nums.length < 1) return -1;
