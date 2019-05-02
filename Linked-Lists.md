@@ -1,6 +1,13 @@
 ### Find the Duplicate Number
+
 * Title:	Solving Algorithmic Problems: Find a Duplicate in an Array
   * Url:	https://medium.com/solvingalgo/solving-algorithmic-problems-find-a-duplicate-in-an-array-3d9edad5ad41
+
+* Title:	Detect loop in linked list(floyd algo / Tortoise and hare algo) - YouTube
+  * Url:	https://www.youtube.com/watch?v=zbozWoMgKW0
+
+* Title:	Why Floyd's cycle detection algorithm works? Detecting loop in a linked list. - YouTube
+  * Url:	https://www.youtube.com/watch?v=LUm2ABqAs1w
 
 ![](https://cdn-images-1.medium.com/max/800/1*cknnmTzcpaHRwgKrBB9A-A.png)
 
