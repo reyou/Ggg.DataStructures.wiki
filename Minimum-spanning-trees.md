@@ -1,3 +1,3 @@
 ### Minimum spanning trees
 
-One of the most important algorithms. Used in distributed system for node discovery.
+One of the most important algorithms. Used in distributed systems for node discovery.
