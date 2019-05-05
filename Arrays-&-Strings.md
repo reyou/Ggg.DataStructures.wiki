@@ -2,6 +2,103 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
+### Pascal's Triangle
+
+![](https://i.imgur.com/tUT71yP.png)
+
+```
+/**
+ * @param {number} numRows
+ * @return {number[][]}
+ */
+var generate = function(numRows) {
+    if (numRows == 0) {
+        return [];
+    }
+    let result = [];
+    for (let i = 0; i < numRows; i++) {
+        result[i] = [];
+    }
+    result[0][0] = 1;
+    resolve(numRows, result, 1);
+    return result;
+};
+
+function resolve(num, arr, current) {
+    if (current == num) {
+        return arr;
+    }
+    arr[current][0] = 1;
+    arr[current][current] = 1;
+    for (let i = 1; i < current; i++) {
+        arr[current][i] = arr[current - 1][i - 1] + arr[current - 1][i];
+    }
+    resolve(num, arr, current + 1);
+}
+```
+
+### Spiral Matrix
+
+![](https://i.imgur.com/Fr3Iiqa.png)
+
+```
+/**
+ * @param {number[][]} matrix
+ * @return {number[]}
+ */
+var spiralOrder = function(matrix) {
+  if (matrix.length == 0) {
+    return [];
+  }
+  let result = [];
+  let rowStart = 0;
+  let rowEnd = matrix.length - 1;
+  let colStart = 0;
+  let colEnd = matrix[0].length - 1;
+  while (true) {
+    // top
+    for (let i = colStart; i <= colEnd; i++) {
+      result.push(matrix[rowStart][i]);
+    }
+    rowStart++;
+    if (rowStart > rowEnd) {
+      return result;
+    }
+    // right
+    for (let i = rowStart; i <= rowEnd; i++) {
+      result.push(matrix[i][colEnd]);
+    }
+    colEnd--;
+    if (colEnd < colStart) {
+      return result;
+    }
+    // bottom
+    for (let i = colEnd; i >= colStart; i--) {
+      result.push(matrix[rowEnd][i]);
+    }
+    rowEnd--;
+    if (rowEnd < rowStart) {
+      return result;
+    }
+    // left
+    for (let i = rowEnd; i >= rowStart; i--) {
+      result.push(matrix[i][colStart]);
+    }
+    colStart++;
+    if (colStart > colEnd) {
+      return result;
+    }
+  }
+  return result;
+};
+console.log(
+  spiralOrder([[2, 3, 4], [5, 6, 7], [8, 9, 10], [11, 12, 13], [14, 15, 16]])
+);
+console.log(spiralOrder([[7], [9], [6]]));
+console.log(spiralOrder([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]));
+console.log(spiralOrder([[1, 2, 3], [4, 5, 6], [7, 8, 9]]));
+```
+
 ### Diagonal Traverse
 
 ![](https://i.imgur.com/WJavtFJ.png)
