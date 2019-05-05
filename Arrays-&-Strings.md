@@ -2,7 +2,7 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
-### Longest Common Prefix
+### Longest Common Prefix (LCP array)
 
 ![](https://i.imgur.com/nc4bBnF.png)
 
