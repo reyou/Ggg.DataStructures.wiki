@@ -4,7 +4,7 @@
 
 ### Longest Common Prefix
 
-![](https://i.imgur.com/czuEzuj.png)
+![](https://i.imgur.com/nc4bBnF.png)
 
 ```
 var longestCommonPrefix = function(strs) {
