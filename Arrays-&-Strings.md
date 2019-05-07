@@ -2,6 +2,35 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
+### Two Sum II - Input array is sorted
+
+![](https://i.imgur.com/gm5R4jJ.png)
+
+```
+/**
+ * @param {number[]} numbers
+ * @param {number} target
+ * @return {number[]}
+ */
+var twoSum = function(numbers, target) {
+  let left = 0;
+  let right = numbers.length - 1;
+  while (left < right) {
+    let mid = left + Math.floor((right - left) / 2);
+    if (numbers[left] + numbers[right] == target) {
+      return [left + 1, right + 1];
+    } else if (numbers[left] + numbers[right] < target) {
+      left++;
+    } else {
+      right--;
+    }
+  }
+  return [-1, -1];
+};
+console.log(twoSum([3, 24, 50, 79, 88, 150, 345], 200));
+```
+
+
 ### Longest Common Prefix (LCP array)
 
 ![](https://i.imgur.com/nc4bBnF.png)
