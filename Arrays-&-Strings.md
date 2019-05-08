@@ -2,6 +2,47 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
+### Rotate Array
+
+![](https://i.imgur.com/TXQIIVM.png)
+
+```
+var rotate = function(nums, k) {
+  let last = nums[nums.length - 1];
+  let turn = k % nums.length;
+  while (turn > 0) {
+    for (let i = nums.length - 1; i > 0; i--) {
+      nums[i] = nums[i - 1];
+    }
+    nums[0] = last;
+    turn--;
+    last = nums[nums.length - 1];
+  }
+  return nums;
+};
+```
+```
+var rotate = function(nums, k) {
+  k = k % nums.length;
+  let count = 0;
+  for (let startIndex = 0; count < nums.length; startIndex++) {
+    let currentIndex = startIndex;
+    let prevValue = nums[startIndex];
+    do {
+      let nextIndex = (currentIndex + k) % nums.length;
+      let temp = nums[nextIndex];
+      nums[nextIndex] = prevValue;
+      prevValue = temp;
+      currentIndex = nextIndex;
+      count++;
+    } while (currentIndex != startIndex);
+  }
+  return nums;
+};
+console.log(rotate([1, 2, 3, 4, 5, 6], 2));
+```
+
+
 ### Minimum Size Subarray Sum
 
 ![](https://i.imgur.com/uRvtgXQ.png)
