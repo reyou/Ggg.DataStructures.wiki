@@ -2,6 +2,25 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
+### Remove Duplicates from Sorted Array
+
+![](https://i.imgur.com/XPgb1Kd.png)
+
+```
+var removeDuplicates = function(nums) {
+    let left = 0;
+    let right = 1;
+    while(right < nums.length) {
+        if(nums[left] != nums[right]) {            
+            left++;
+            nums[left] = nums[right];
+        }                
+        right++;
+    }
+    return left + 1;
+};
+```
+
 ### Rotate Array
 
 ![](https://i.imgur.com/TXQIIVM.png)
