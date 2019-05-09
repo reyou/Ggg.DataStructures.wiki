@@ -2,6 +2,10 @@
 * Arraylist & Resizable Arrays
 * StringBuilder
 
+### Move Zeroes
+
+![](https://i.imgur.com/4Xwbgde.png)
+
 ### Remove Duplicates from Sorted Array
 
 ![](https://i.imgur.com/XPgb1Kd.png)
