@@ -6,6 +6,25 @@
 
 ![](https://i.imgur.com/4Xwbgde.png)
 
+```
+var moveZeroes = function(nums) {
+    let left = 0;
+    let right = 1;
+    if(nums.length < 2) return;  
+    while(right < nums.length) {
+        if(nums[right] != 0) {
+            while(nums[left] != 0 && left < right) {
+                left++;               
+            }
+            let temp = nums[left];
+            nums[left] = nums[right];            
+            nums[right] = temp;
+        }
+        right++;
+    }
+};
+```
+
 ### Remove Duplicates from Sorted Array
 
 ![](https://i.imgur.com/XPgb1Kd.png)
