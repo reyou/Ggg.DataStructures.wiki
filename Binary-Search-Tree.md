@@ -1,3 +1,33 @@
+### Inorder Successor in BST
+
+![](https://i.imgur.com/00MdoBn.png)
+
+**Basic (In-order with Extra Space)**
+
+```
+var inorderSuccessor = function(root, p) {
+    let arr = [];
+    build(root, arr);
+    for (let i = 0; i < arr.length; i++) {
+        if (arr[i].val == p.val) {
+            if (i + 1 < arr.length) {
+                return arr[i + 1];
+            }
+        }
+    }
+    return null;
+};
+
+function build(root, arr) {
+    if (!root) return arr;
+    build(root.left, arr);
+    arr.push(root);
+    build(root.right, arr);
+    return arr;
+}
+```
+
+
 ### Validate Binary Search Tree
 
 ![](https://i.imgur.com/IrrJ02r.png)
