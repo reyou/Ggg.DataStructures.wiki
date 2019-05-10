@@ -6,6 +6,8 @@ In the tree below, each node meets the condition that the node contains a value 
 
 ![](https://i.imgur.com/AvNXFic.png)
 
+**Recursive**
+
 ```
 var isValidBST = function(root) {
     let min = -2147483648
@@ -18,6 +20,32 @@ function resolve(root, min, max) {
     if (root.val > max || root.val < min) return false;
     return resolve(root.left, min, root.val - 1) &&
         resolve(root.right, root.val + 1, max);
+}
+```
+
+**Inorder traversal**
+
+```
+class Solution {
+  public boolean isValidBST(TreeNode root) {
+    Stack<TreeNode> stack = new Stack();
+    double inorder = - Double.MAX_VALUE;
+
+    while (!stack.isEmpty() || root != null) {
+      while (root != null) {
+        stack.push(root);
+        root = root.left;
+      }
+      root = stack.pop();
+      // If next element in inorder traversal
+      // is smaller than the previous one
+      // that's not BST.
+      if (root.val <= inorder) return false;
+      inorder = root.val;
+      root = root.right;
+    }
+    return true;
+  }
 }
 ```
 
