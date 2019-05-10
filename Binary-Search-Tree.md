@@ -1,3 +1,28 @@
+### Validate Binary Search Tree
+
+![](https://i.imgur.com/IrrJ02r.png)
+
+In the tree below, each node meets the condition that the node contains a value larger than its left child and smaller than its right child hold, and yet it is not a BST: the value 5 is on the right subtree of the node containing 20, a violation of the BST property.
+
+![](https://i.imgur.com/AvNXFic.png)
+
+```
+var isValidBST = function(root) {
+    let min = -2147483648
+    let max = 2147483648;
+    return resolve(root, min, max);
+};
+
+function resolve(root, min, max) {
+    if (!root) return true;
+    if (root.val > max || root.val < min) return false;
+    return resolve(root.left, min, root.val - 1) &&
+        resolve(root.right, root.val + 1, max);
+}
+```
+
+***
+
 Like a normal binary tree, we can traverse a BST in **preorder, inorder, postorder or level-order**. 
 
 However, **it is noteworthy that inorder traversal in BST will be in ascending order. Therefore, the inorder traversal is the most frequent used traversal method of a BST**.
