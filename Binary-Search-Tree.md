@@ -1,3 +1,7 @@
+Like a normal binary tree, we can traverse a BST in **preorder, inorder, postorder or level-order**. 
+
+However, **it is noteworthy that inorder traversal in BST will be in ascending order. Therefore, the inorder traversal is the most frequent used traversal method of a BST**.
+
 * Title:	Binary Tree Inorder Traversal - LeetCode
   * Url:	https://leetcode.com/problems/binary-tree-inorder-traversal/
 
