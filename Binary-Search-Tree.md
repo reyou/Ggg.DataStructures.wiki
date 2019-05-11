@@ -1,5 +1,9 @@
 ### Insert into a Binary Search Tree
 
+The time complexity of the insertion operation is the same with search operation which is O(h). Or O(N) in the worst case and O(logN) ideally if the tree is well organized.
+
+The space complexity of the recursion solution is O(h) as well. In other word, O(N) in the worst case and O(logN) ideally. **If you implement the algorithm iteratively, the space complexity can be O(1).**
+
 ```
 var insertIntoBST = function(root, val) {
     if(val < root.val) {
