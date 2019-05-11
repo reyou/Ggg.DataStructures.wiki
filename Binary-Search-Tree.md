@@ -3,8 +3,8 @@
 There are three possible situations here :
 
 1. **Node is a leaf**, and one could delete it straightforward : node = null.
-1. **Node is not a leaf and has a right child**. Then the node could be replaced by its successor (the next) which is somewhere lower in the right sub-tree. Then one could proceed down recursively to delete the successor.
-1. **Node is not a leaf, has no right child and has a left child**. That means that its successor is somewhere upper in the tree but we don't want to go back. Let's use the predecessor (previous) here which is somewhere lower in the left sub-tree. The node could be replaced by its predecessor and then one could proceed down recursively to delete the predecessor.
+1. **Node is not a leaf and has a right child**. Then the node could be replaced by its **successor (the next)** which is somewhere lower in the right sub-tree. Then one could proceed down recursively to delete the successor.
+1. **Node is not a leaf, has no right child and has a left child**. That means that its successor is somewhere upper in the tree but we don't want to go back. Let's use the **predecessor (previous)** here which is somewhere lower in the left sub-tree. The node could be replaced by its predecessor and then one could proceed down recursively to delete the predecessor.
 
 
 ![](https://i.imgur.com/XM9HMNN.png)
