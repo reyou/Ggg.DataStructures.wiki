@@ -1,3 +1,27 @@
+### Search in a Binary Search Tree
+
+![](https://i.imgur.com/4zMq2hg.png)
+
+```
+var searchBST = function(root, val) {
+    if (!root) {
+        return null;
+    }
+    if (root.val == val) {
+        return root;
+    }
+    let left = searchBST(root.left, val);
+    if (left) {
+        return left;
+    }
+    let right = searchBST(root.right, val);
+    if (right) {
+        return right;
+    }
+    return null;
+};
+```
+
 ### Binary Search Tree Iterator
 
 ![](https://i.imgur.com/GClwV7p.png)
