@@ -1,3 +1,37 @@
+### Binary Search Tree Iterator
+
+![](https://i.imgur.com/GClwV7p.png)
+
+```
+var BSTIterator = function(root) {
+    this.stack = [];
+    this.smallest = null;
+    let temp = root;
+    while (temp) {
+        this.stack.push(temp);
+        this.smallest = temp.val;
+        temp = temp.left;
+    }
+};
+
+BSTIterator.prototype.next = function() {
+    if (this.stack.length > 0) {
+        let node = this.stack.pop();
+        this.smallest = node.val;
+        let temp = node.right;
+        while (temp) {
+            this.stack.push(temp);
+            temp = temp.left;
+        }
+    }
+    return this.smallest;
+};
+
+BSTIterator.prototype.hasNext = function() {
+    return this.stack.length > 0;
+};
+```
+
 ### Inorder Successor in BST
 
 ![](https://i.imgur.com/00MdoBn.png)
