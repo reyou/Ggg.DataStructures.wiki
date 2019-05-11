@@ -10,15 +10,10 @@ var searchBST = function(root, val) {
     if (root.val == val) {
         return root;
     }
-    let left = searchBST(root.left, val);
-    if (left) {
-        return left;
+    if(val < root.val) {
+        return searchBST(root.left, val);
     }
-    let right = searchBST(root.right, val);
-    if (right) {
-        return right;
-    }
-    return null;
+    return searchBST(root.right, val);
 };
 ```
 
