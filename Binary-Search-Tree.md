@@ -1,3 +1,7 @@
+### Deletion in a BST
+
+![](https://i.imgur.com/XM9HMNN.png)
+
 ### Insert into a Binary Search Tree
 
 The time complexity of the insertion operation is the same with search operation which is O(h). Or O(N) in the worst case and O(logN) ideally if the tree is well organized.
