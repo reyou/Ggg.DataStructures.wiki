@@ -2,6 +2,7 @@
 
 ![](https://i.imgur.com/4zMq2hg.png)
 
+#### Recursive
 ```
 var searchBST = function(root, val) {
     if (!root) {
@@ -15,6 +16,23 @@ var searchBST = function(root, val) {
     }
     return searchBST(root.right, val);
 };
+```
+#### Iterative
+
+```
+class Solution {
+    public TreeNode searchBST(TreeNode root, int target) {
+        TreeNode cur = root;
+        while (cur != null && cur.val != target) {
+            if (target < cur.val) {
+                cur = cur.left;
+            } else {
+                cur = cur.right;
+            }
+        }
+        return cur;
+    }
+}
 ```
 
 ### Binary Search Tree Iterator
