@@ -1,3 +1,27 @@
+### Insert into a Binary Search Tree
+
+```
+var insertIntoBST = function(root, val) {
+    if(val < root.val) {
+        if(root.left) {
+            insertIntoBST(root.left, val);
+        }
+        else {
+            root.left = new TreeNode(val);
+        }
+    }
+    else {
+        if(root.right) {
+            insertIntoBST(root.right, val);
+        }
+        else {
+            root.right = new TreeNode(val);
+        }
+    }
+    return root;
+};
+```
+
 ### Search in a Binary Search Tree
 
 ![](https://i.imgur.com/4zMq2hg.png)
