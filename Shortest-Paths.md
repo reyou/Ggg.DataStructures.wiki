@@ -1,6 +1,9 @@
+* Title:	Shortest path problem - Wikipedia
+  * Url:	https://en.wikipedia.org/wiki/Shortest_path_problem
+
 The number of EDGES in a simple path in a GRAPH is, at most, the number of VERTICES minus one.
 
-### DAG
+### Directed acyclic graphs (DAGs)
 
 One pass of Bellman-Ford: O(V + E)
 
