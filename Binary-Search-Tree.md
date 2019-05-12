@@ -1,3 +1,8 @@
+### height-balanced BST
+
+**The depth of the two sub-trees of every node never differ by more than 1**.   
+We can also validate the tree recursively according to this rule.
+
 ### Lowest Common Ancestor of a Binary Search Tree
 
 ![](https://i.imgur.com/8DMCDsC.png)
