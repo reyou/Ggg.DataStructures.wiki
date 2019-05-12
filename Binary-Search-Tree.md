@@ -1,3 +1,21 @@
+### Lowest Common Ancestor of a Binary Search Tree
+
+![](https://i.imgur.com/8DMCDsC.png)
+
+```
+var lowestCommonAncestor = (root, p, q) => {
+  // Lowest Common Ancestor bigger than both p and q so we move left
+  if (p.val < root.val && q.val < root.val) {
+    return lowestCommonAncestor(root.left, p, q);
+  }
+  // Lowest Common Ancestor small than both p and q so we move right
+  if (p.val > root.val && q.val > root.val) {
+    return lowestCommonAncestor(root.right, p, q);
+  }
+  return root;
+};
+```
+
 ### Binary Search Tree
 
 Usually, if you want to store data in **order and need several operations**, such as search, insertion or deletion, at the same time, a BST might be a good choice.
