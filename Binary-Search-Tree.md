@@ -11,6 +11,54 @@ There are three possible situations here :
 
 ![](https://i.imgur.com/XM9HMNN.png)
 
+```
+var deleteNode = function(root, key) {
+  if (root == null) {
+    return null;
+  }
+  // search left
+  if (key < root.val) {
+    root.left = deleteNode(root.left, key);
+  }
+  // search right
+  else if (key > root.val) {
+    root.right = deleteNode(root.right, key);
+  }
+  // target found
+  else {
+    // target is a leaf (dead end node)
+    if (root.left == null && root.right == null) {
+      root = null;
+    }
+    // target has right child
+    else if (root.right) {
+      let successor = function(root2) {
+        let temp = root2.right;
+        while (temp.left) {
+          temp = temp.left;
+        }
+        return temp.val;
+      };
+      root.val = successor(root);
+      root.right = deleteNode(root.right, root.val);
+    }
+    // target has left child
+    else {
+      let predecessor = function(root2) {
+        let temp = root2.left;
+        while (temp.right) {
+          temp = temp.right;
+        }
+        return temp.val;
+      };
+      root.val = predecessor(root);
+      root.left = deleteNode(root.left, root.val);
+    }
+  }
+  return root;
+};
+```
+
 ### Insert into a Binary Search Tree
 
 The time complexity of the insertion operation is the same with search operation which is O(h). Or O(N) in the worst case and O(logN) ideally if the tree is well organized.
