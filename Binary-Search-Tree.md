@@ -2,6 +2,9 @@
 
 For the implementation above, similar to the recursion solution of the search operation, the **time complexity is O(h)** in the worst case. And according to the **depth of recursion, the space complexity is also O(h) in the worst case**.
 
+We can also represent the complexity using the total number of nodes N. 
+The time complexity and space complexity will be **O(logN) in the best case but O(N) in the worse case**.
+
 There are three possible situations here :
 
 1. **Node is a leaf**, and one could delete it straightforward : node = null.
