@@ -5,6 +5,8 @@ For the implementation above, similar to the recursion solution of the search op
 We can also represent the complexity using the total number of nodes N. 
 The time complexity and space complexity will be **O(logN) in the best case but O(N) in the worse case**.
 
+If you can try to implement the strategy **iteratively**, you will reduce the space complexity to O(1).
+
 There are three possible situations here :
 
 1. **Node is a leaf**, and one could delete it straightforward : node = null.
