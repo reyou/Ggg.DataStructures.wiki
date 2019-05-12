@@ -1,3 +1,9 @@
+### Binary Search Tree
+
+Usually, if you want to store data in **order and need several operations**, such as search, insertion or deletion, at the same time, a BST might be a good choice.
+
+![](https://i.imgur.com/sB1koEG.png)
+
 ### Deletion in a BST
 
 For the implementation above, similar to the recursion solution of the search operation, the **time complexity is O(h)** in the worst case. And according to the **depth of recursion, the space complexity is also O(h) in the worst case**.
