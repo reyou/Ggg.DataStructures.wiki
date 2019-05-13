@@ -1,3 +1,28 @@
+### Convert Sorted Array to Binary Search Tree
+
+![](https://i.imgur.com/TeiybfN.png)
+
+```
+var sortedArrayToBST = function(nums) {
+    let root = resolve(nums, 0, nums.length - 1);
+    return root;
+};
+
+function resolve(nums, left, right) {
+    if (left > right) {
+        return null;
+    }
+    let mid = left + Math.floor((right - left) / 2);
+    let root = new TreeNode(nums[mid]);
+
+    root.left = resolve(nums, left, mid - 1);
+    root.right = resolve(nums, mid + 1, right);
+
+    return root;
+}
+```
+
+
 ### Determine if a binary tree is height-balanced
 
 **The depth of the two sub-trees of every node never differ by more than 1**.   
