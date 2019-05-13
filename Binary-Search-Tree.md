@@ -1,4 +1,4 @@
-### height-balanced BST
+### Determine if a binary tree is height-balanced
 
 **The depth of the two sub-trees of every node never differ by more than 1**.   
 We can also validate the tree recursively according to this rule.
