@@ -3,6 +3,28 @@
 **The depth of the two sub-trees of every node never differ by more than 1**.   
 We can also validate the tree recursively according to this rule.
 
+![](https://i.imgur.com/ftt6nHJ.png)
+
+```
+var isBalanced = function(root) {
+    if (!root) return true;
+    let leftCount = getHeight(root.left);
+    let rightCount = getHeight(root.right);
+    result = Math.abs(leftCount - rightCount) < 2;
+    if (result && isBalanced(root.left) && isBalanced(root.right)) {
+        return true;
+    }
+    return false;
+};
+
+function getHeight(node) {
+    if (node == null) {
+        return 0;
+    }
+    return 1 + Math.max(getHeight(node.left), getHeight(node.right));
+};
+```
+
 ### Lowest Common Ancestor of a Binary Search Tree
 
 ![](https://i.imgur.com/8DMCDsC.png)
