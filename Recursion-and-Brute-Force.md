@@ -1,3 +1,36 @@
+### Search a 2D Matrix II
+
+![](https://i.imgur.com/orQGIFa.png)
+
+#### Recursive
+
+```
+var searchMatrix = function(matrix, target) {
+    if(!matrix || matrix.length == 0) return false;
+    let result = resolve(matrix, 0, matrix[0].length - 1, target);
+    return result;
+};
+
+function resolve(matrix, row, col, target) {    
+    if(row >= matrix.length || col < 0) {
+        return false;
+    }    
+    let val = matrix[row][col];
+    if(val == target) {
+        return true;
+    }  
+    if(target > val) {
+        return resolve(matrix, ++row, col, target);
+    }
+    return resolve(matrix, row, --col, target);
+}
+```
+
+#### Iterative
+
+![](https://i.imgur.com/lJAgtun.png)
+
+
 ### Closest Binary Search Tree Value
 If you feel there is a recursion in the problem, first figure out base case of the function.
 
