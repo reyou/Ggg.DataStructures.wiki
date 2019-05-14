@@ -1,3 +1,7 @@
+### Quick Sort
+
+![](https://i.imgur.com/IMHOYYq.png)
+
 ### Pseudocode template
 
 ```
