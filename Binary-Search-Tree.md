@@ -325,16 +325,22 @@ In the tree below, each node meets the condition that the node contains a value 
 
 ```
 var isValidBST = function(root) {
-    let min = -2147483648
-    let max = 2147483648;
-    return resolve(root, min, max);
+    let min = -9999999999
+    let max = 9999999999
+    let result = resolve(root, min, max);
+    return result;
 };
 
 function resolve(root, min, max) {
-    if (!root) return true;
-    if (root.val > max || root.val < min) return false;
-    return resolve(root.left, min, root.val - 1) &&
-        resolve(root.right, root.val + 1, max);
+    if(!root) {
+        return true;
+    }
+    if(root.val <= min || root.val >= max) {
+        return false;
+    }
+    let isValidL = resolve(root.left, min, root.val);
+    let isValidR = resolve(root.right, root.val, max);
+    return isValidL && isValidR;
 }
 ```
 
