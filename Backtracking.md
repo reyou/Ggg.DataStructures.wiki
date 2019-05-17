@@ -3,6 +3,11 @@
 ![](https://i.imgur.com/ZZTpOWt.png)
 
 ```
+/**
+ * @param {number} n
+ * @param {number} k
+ * @return {number[][]}
+ */
 var combine = function(n, k) {
   let collection = [];
   let buffer = [];
@@ -24,7 +29,7 @@ function canPlace(buffer, val, k) {
 
 function resolve(n, k, buffer, collection) {
   if (buffer.length == k) {
-    return collection;
+    return;
   }
   for (let i = 1; i <= n; i++) {
     let isPlace = canPlace(buffer, i, k);
@@ -37,7 +42,7 @@ function resolve(n, k, buffer, collection) {
       buffer.pop();
     }
   }
-  return collection;
+  return;
 }
 
 console.log(JSON.stringify(combine(4, 2)));
