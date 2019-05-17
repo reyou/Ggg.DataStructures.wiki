@@ -97,3 +97,42 @@ Each intermediate node represents a partial candidate solution that could potent
 Once we can determine if certain node **cannot possibly lead to a valid solution**, we **abandon** the current node and **backtrack** to its parent node to explore other possibilities. It is due to this backtracking behaviour, the backtracking algorithms are often much faster than the brute-force search algorithm, since **it eliminates many unnecessary exploration**. 
 
 ![](https://i.imgur.com/EYTZuXs.png)
+
+
+### No backtracking Case
+
+Fill an array with all evens.
+
+```
+// fill the array with all evens (2, 4, 6 ..)
+
+function getRandom(min, max) {
+  var random = Math.floor(Math.random() * (+max - +min)) + +min;
+  return random;
+}
+
+function fillArray(n) {
+  let arr = [];
+  resolve(arr, n);
+  return arr;
+}
+
+function resolve(arr, n) {
+  // base case
+  if (arr.length == n) {
+    return true;
+  }
+  let number = getRandom(0, 10);
+  if (number % 2 == 0) {
+    arr.push(number);
+  }
+  // retry
+  return resolve(arr, n);
+}
+
+// fill array with 10 random even numbers
+let result = fillArray(10);
+console.log(result);
+```
+
+
