@@ -1,3 +1,50 @@
+### Same Tree - Iterative vs Recursion
+
+#### Recursion
+
+```
+ public boolean isSameTree(TreeNode p, TreeNode q) {
+    // p and q are both null
+    if (p == null && q == null) return true;
+    // one of p and q is null
+    if (q == null || p == null) return false;
+    if (p.val != q.val) return false;
+    return isSameTree(p.right, q.right) && isSameTree(p.left, q.left);
+  }
+```
+
+#### Iterative
+
+```
+var isSameTree = function(p, q) {
+    let stack = [p, q];
+
+    while (stack.length > 0) {
+        var q = stack.pop();
+        var p = stack.pop();
+        // We don't return here like in the recursive solution, 
+        // as we just want the execution to continue with the 
+        // remaining elements in the stack.
+        if (!p && !q) continue; 
+
+        if (!p || !q) return false;
+
+        if (p.val === q.val) {
+            stack.push(p.left);
+            stack.push(q.left);
+            stack.push(p.right);
+            stack.push(q.right);
+        } else {
+            return false;
+        }
+    }
+
+    return true;
+};
+```
+
+
+
 ### Unfold Recursion - Risk of Stackoverflow
 
 Unfortunately, not every recursion can be converted to tail recursion, and not every compiler supports the optimization of the tail recursion.
