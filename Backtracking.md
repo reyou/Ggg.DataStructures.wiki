@@ -71,6 +71,8 @@ function resolve(matrix, row, target, total) {
 }
 ```
 
+![](https://i.imgur.com/2myeNQ3.png)
+
 ### Template
 
 ```
