@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/ZZTpOWt.png)
 
+![](https://i.imgur.com/I29upqH.png)
+
 ```
 /**
  * @param {number} n
