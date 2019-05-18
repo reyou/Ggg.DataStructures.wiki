@@ -2,6 +2,21 @@
 
 ![](https://i.imgur.com/8DOttHI.png)
 
+for n = 2 we know that we have 
+
+* 2 left parentheses ((  
+* 2 right parentheses ))
+
+so for each recursive call we are going to take 2 decisions:
+
+1. Can we put a left parentheses?
+1. Can we put a right parentheses?
+
+**How do we know** if we are able to put a left or right parentheses at each recursive call?
+
+We can put a **left parentheses** as long as we have at least one left parentheses available but 
+for the **right ones** we can add them only when we have more right parentheses available because we know that we have already added the corresponding left parentheses before adding the right one.
+
 ![](https://i.imgur.com/VwT8teQ.png)
 
 ```
