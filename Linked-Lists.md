@@ -1,6 +1,11 @@
 ### Reverse a Linked List
 
+#### iterative
 ![](https://i.imgur.com/FDjlKAi.png)
+
+#### recursive
+
+![](https://i.imgur.com/yUlJU8z.png)
 
 ### Find the Duplicate Number
 
