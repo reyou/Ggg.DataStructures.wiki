@@ -1,3 +1,32 @@
+### Generate Parentheses
+
+![](https://i.imgur.com/8DOttHI.png)
+
+```
+var generateParenthesis = function(n) {
+    let buffer = "";
+    let col = [];
+    let open = 0;
+    let close = 0;
+    resolve(open, close, n, buffer, col);
+    return col;
+};
+
+function resolve(open, close, n, buffer, col) {
+    if (close == n) {
+        col.push(buffer);
+        return;
+    } else {
+        if (open < n) {
+            resolve(open + 1, close, n, buffer + "(", col)
+        }
+        if (open > close) {
+            resolve(open, close + 1, n, buffer + ")", col);
+        }        
+    }
+}
+```
+
 ### Combinations
 
 ![](https://i.imgur.com/ZZTpOWt.png)
