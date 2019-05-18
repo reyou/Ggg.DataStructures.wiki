@@ -1,3 +1,12 @@
+### Find the rightmost cousin of a binary tree
+
+* Title:	Find the rightmost cousin of a binary tree - Algorithms and Problem SolvingAlgorithms and Problem Solving
+  * Url:	http://www.zrzahid.com/find-the-rightmost-cousin-of-a-binary-tree/
+
+![](https://i.imgur.com/EUOoZwR.png)
+
+![](https://i.imgur.com/bUANdCU.png)
+
 ### Convert Sorted Array to Binary Search Tree
 
 ![](https://i.imgur.com/TeiybfN.png)
