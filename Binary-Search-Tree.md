@@ -392,6 +392,14 @@ However, **it is noteworthy that inorder traversal in BST will be in ascending o
 * https://en.wikipedia.org/wiki/Binary_search_tree
 ***
 
+
+### Binary Tree Level Order Traversal
+
+![](https://i.imgur.com/7Gkmjmm.png)
+
+![](https://i.imgur.com/h4j901X.png)
+
+
 ### Binary Tree Inorder Traversal (Recursive and Traversal)
 ```
 var inorderTraversal = function(root) {
