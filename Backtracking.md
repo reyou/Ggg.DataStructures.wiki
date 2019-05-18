@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/8DOttHI.png)
 
+![](https://i.imgur.com/VwT8teQ.png)
+
 ```
 var generateParenthesis = function(n) {
     let buffer = "";
