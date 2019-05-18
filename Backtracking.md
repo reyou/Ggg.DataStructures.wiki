@@ -1,3 +1,7 @@
+### Abandons a candidate
+
+Backtracking is a general algorithm for finding all (or some) solutions to some computational problems (**notably constraint satisfaction problems**), which incrementally builds candidates to the solution and **abandons a candidate ("backtracks")** as soon as it determines that the **candidate cannot leads to a valid solution**.
+
 ### Generate Parentheses
 
 ![](https://i.imgur.com/8DOttHI.png)
