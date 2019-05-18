@@ -1,3 +1,7 @@
+### Reverse a Linked List
+
+![](https://i.imgur.com/FDjlKAi.png)
+
 ### Find the Duplicate Number
 
 * Title:	Solving Algorithmic Problems: Find a Duplicate in an Array
