@@ -1,3 +1,7 @@
+### Intro
+
+A **divide-and-conquer algorithm works by recursively** breaking the problem down into two or more sub-problems of the same or related type, **until these sub-problems become simple enough to be solved directly**. Then one combines the results of sub-problems to form the final solution.
+
 ### Quick Sort
 
 ![](https://i.imgur.com/IMHOYYq.png)
