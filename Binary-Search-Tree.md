@@ -1,3 +1,7 @@
+### Traverse the tree
+
+![](https://i.imgur.com/2kxaJuU.png)
+
 ### Convert Binary Search Tree to Sorted Doubly Linked List
 
 ![](https://i.imgur.com/4jA0V6H.png)
