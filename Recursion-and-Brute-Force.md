@@ -1,3 +1,7 @@
+### Largest Rectangle in Histogram
+
+![](https://i.imgur.com/UIjhAsk.png)
+
 ### Same Tree - Iterative vs Recursion
 
 #### Recursion
