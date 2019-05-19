@@ -351,6 +351,10 @@ cba
 ```
 ***
 
+### Permutations - Backtracking
+
+![](https://i.imgur.com/aVOWOuT.png)
+
 ### Reverse String
 ```
 function reverse(text) {
