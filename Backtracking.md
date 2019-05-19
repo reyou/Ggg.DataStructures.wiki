@@ -1,3 +1,7 @@
+### Implement permutation of k items out  of n items
+
+![](https://i.imgur.com/y6rbqNW.png)
+
 ### Divide and Conquer VS. Backtracking
 
 1. Often the case, the **divide-and-conquer problem has a sole (single) solution**, while the **backtracking problem has unknown number of solutions**. For example, when we apply the merge sort algorithm to sort a list, we obtain a single sorted list, while there are many solutions to place the queens for the N-queen problem.
