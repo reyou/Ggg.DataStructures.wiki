@@ -5,6 +5,10 @@
 * Title:	algorithm - Maximize the rectangular area under Histogram - Stack Overflow
   * Url:	https://stackoverflow.com/questions/4311694/maximize-the-rectangular-area-under-histogram
 
+![](https://i.imgur.com/v0m8dEq.png)
+
+![](https://i.imgur.com/ruF5PMH.png)
+
 
 ### Same Tree - Iterative vs Recursion
 
