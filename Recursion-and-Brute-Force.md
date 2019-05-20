@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/uAAbc7Q.png)
 
+![](https://i.imgur.com/6t3KY9Q.png)
+
 ![](https://i.imgur.com/y0vTSb3.png)
 
 ### Largest Rectangle in Histogram
