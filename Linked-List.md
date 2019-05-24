@@ -1,3 +1,9 @@
+### Remove Linked List Elements
+
+![](https://i.imgur.com/LyUR3wZ.png)
+
+![](https://i.imgur.com/wHFbXVO.png)
+
 ### Remove Nth Node From End of List
 
 ![](https://i.imgur.com/5fwRLts.png)
