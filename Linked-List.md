@@ -1,3 +1,11 @@
+### Copy List with Random Pointer
+
+![](https://i.imgur.com/SJJlfDO.png)
+
+![](https://i.imgur.com/wOCH3uk.png)
+
+![](https://i.imgur.com/3x53SGM.png)
+
 ### Insert into a Cyclic Sorted List
 
 ![](https://i.imgur.com/FPpxOAh.png)
