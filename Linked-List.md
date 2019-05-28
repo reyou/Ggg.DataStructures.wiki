@@ -1,3 +1,9 @@
+### Rotate List
+
+![](https://i.imgur.com/5Hdx34J.png)
+
+![](https://i.imgur.com/5HRGmPC.png)
+
 ### Copy List with Random Pointer
 
 ![](https://i.imgur.com/SJJlfDO.png)
