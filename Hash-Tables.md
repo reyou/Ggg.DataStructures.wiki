@@ -1,3 +1,9 @@
+### Minimum Index Sum of Two Lists
+
+![](https://i.imgur.com/wDSc8a6.png)
+
+![](https://i.imgur.com/ThckJdt.png)
+
 ### Isomorphic Strings
 
 ![](https://i.imgur.com/gceDHzv.png)
