@@ -1,3 +1,10 @@
+### Contains Duplicate II
+
+![](https://i.imgur.com/e5ihQGu.png)
+
+![](https://i.imgur.com/vHJ3Frz.png)
+
+
 ### Intersection of Two Arrays II
 
 ![](https://i.imgur.com/1HRR94G.png)
