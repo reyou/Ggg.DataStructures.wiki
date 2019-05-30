@@ -1,3 +1,10 @@
+### Intersection of Two Arrays II
+
+![](https://i.imgur.com/1HRR94G.png)
+
+![](https://i.imgur.com/yfBLKVS.png)
+
+
 ### Minimum Index Sum of Two Lists
 
 ![](https://i.imgur.com/wDSc8a6.png)
