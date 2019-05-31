@@ -1,3 +1,9 @@
+### Group Shifted Strings
+
+![](https://i.imgur.com/pbSqMNq.png)
+
+![](https://i.imgur.com/Hpn4Bax.png)
+
 ### Group Anagrams
 
 ![](https://i.imgur.com/dQWSVVS.png)
