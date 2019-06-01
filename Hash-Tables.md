@@ -1,3 +1,9 @@
+### Two Sum III - Data structure design
+
+![](https://i.imgur.com/52NgC3w.png)
+
+![](https://i.imgur.com/oSLhjOx.png)
+
 ### Longest Substring Without Repeating Characters
 
 ![](https://i.imgur.com/bDup40P.png)
