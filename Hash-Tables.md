@@ -1,3 +1,9 @@
+### Insert Delete GetRandom O(1)
+
+![](https://i.imgur.com/pJ9aO4p.png)
+
+![](https://i.imgur.com/ggu4FXn.png)
+
 ### Unique Word Abbreviation
 
 ![](https://i.imgur.com/WGNgdFk.png)
