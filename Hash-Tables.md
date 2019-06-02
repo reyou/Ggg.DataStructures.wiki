@@ -1,3 +1,9 @@
+### Unique Word Abbreviation
+
+![](https://i.imgur.com/WGNgdFk.png)
+
+![](https://i.imgur.com/JIKPEm8.png)
+
 ### Top K Frequent Elements
 
 ![](https://i.imgur.com/oUStxRY.png)
