@@ -308,55 +308,9 @@ subset: c
 ***
 
 ### Print All Permutations
-```
-/* 
-abc
-    a
-        ab
-            abc
-        ac
-            acb
-    b
-        ba
-            bac
-        bc
-            bca
-    c
-        ca
-            cab
-        cb
-            cba
-*/
-function permute(str) {
-  return permute2("", str, []);
-}
-function permute2(builder, rem, results) {
-  if (rem.length == 0) {
-    results.push(builder);
-    return results;
-  }
-  for (let i = 0; i < rem.length; i++) {
-    // abc -> bc -> c
-    let rem2 = rem.substring(0, i) + rem.substring(i + 1);
-    // "" + [[a]bc]
-    let builder2 = builder + rem.substring(i, i + 1);
-    // ("a","bc")
-    permute2(builder2, rem2, results);
-  }
-  return results;
-}
 
-let results = permute("abc");
-console.log(results);
-```
-```
-abc
-acb
-bac
-bca
-cab
-cba
-```
+![](https://i.imgur.com/oGrqd6n.png)
+ 
 ***
 
 ### Permutations - Backtracking
