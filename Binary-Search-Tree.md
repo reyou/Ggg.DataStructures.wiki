@@ -1,3 +1,9 @@
+### Maximum Depth of N-ary Tree
+
+![](https://i.imgur.com/NCs0i3r.png)
+
+![](https://i.imgur.com/njwEklB.png)
+
 ### N-ary Tree Level Order Traversal
 
 ![](https://i.imgur.com/t1myA4h.png)
