@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/PfcBqeQ.png)
 
+![](https://i.imgur.com/eguq34M.png)
+
 ### Maximum Depth of N-ary Tree
 
 ![](https://i.imgur.com/NCs0i3r.png)
