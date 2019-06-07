@@ -14,14 +14,31 @@ Here is an example of a trie:
 #### pseudo-code
 
 ```
-1. Initialize: cur = root
-   // [b,a,d]
-2. for each char c in target string S:
+1. Initialize: node = root
+// [b,a,d]
+2. for each targetChar in targetString
 	// if [a] does not have a child [b]
-3.      if cur does not have a child c:
-            // a.children[b] = new Trie
-4.          cur.children[c] = new Trie node
-5.      cur = cur.children[c]
-6. cur is the node which represents the string S
+3.      if node.children[targetChar] === null
+	    // a.children[b] = new Trie
+4.          node.children[targetChar] = new Trie node
+5.      node = node.children[targetChar]
+6. node is the node which represents the targetString
 ```
+
+### Search
+
+![](https://i.imgur.com/SwrRn7k.png)
+
+#### pseudo-code
+
+```
+1. Initialize: node = root
+// [b, a]
+2. for each targetChar in targetString 
+3.      if node does not have a child targetChar:
+4.          return false;
+5.      node = node.children[targetChar]
+6. return true;
+```
+
 
