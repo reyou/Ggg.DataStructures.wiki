@@ -1,3 +1,12 @@
+### Replace Words
+
+![](https://i.imgur.com/lDmW2TA.png)
+
+#### Brute Force
+
+![](https://i.imgur.com/AgOxi7D.png)
+
+
 ### Map Sum Pairs
 
 ![](https://i.imgur.com/OiQ4tWh.png)
