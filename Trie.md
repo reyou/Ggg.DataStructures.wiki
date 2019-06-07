@@ -6,3 +6,7 @@ Here is an example of a trie:
 
 ![](https://i.imgur.com/XPO1nh0.png)
 
+### Insert
+
+![](https://i.imgur.com/YhLTOkP.png)
+![](https://i.imgur.com/6PSUa5B.png)
