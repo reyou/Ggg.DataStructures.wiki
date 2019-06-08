@@ -1,3 +1,9 @@
+### Maximum XOR of Two Numbers in an Array
+
+![](https://i.imgur.com/57M0ZF1.png)
+
+![](https://i.imgur.com/Ba8tsHc.png)
+
 ### Add and Search Word - Data structure design
 
 ![](https://i.imgur.com/i4tDIWc.png)
