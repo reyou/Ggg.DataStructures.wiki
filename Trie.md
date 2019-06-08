@@ -1,3 +1,9 @@
+### Add and Search Word - Data structure design
+
+![](https://i.imgur.com/i4tDIWc.png)
+
+![](https://i.imgur.com/CPvYxly.png)
+
 ### Replace Words
 
 ![](https://i.imgur.com/lDmW2TA.png)
