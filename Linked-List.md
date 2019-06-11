@@ -1,3 +1,10 @@
+### LRU Cache   
+
+![](https://i.imgur.com/PlPzE0H.png)
+
+![](https://i.imgur.com/rgGtut1.png)
+
+
 ### Rotate List
 
 ![](https://i.imgur.com/5Hdx34J.png)
