@@ -1,6 +1,8 @@
-* Hash Tables
-* Arraylist & Resizable Arrays
-* StringBuilder
+### 3Sum  
+
+![](https://i.imgur.com/S2m8qxk.png)
+
+![](https://i.imgur.com/3oOuoVx.png)
 
 ### Move Zeroes
 
