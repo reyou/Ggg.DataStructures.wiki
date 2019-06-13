@@ -1,4 +1,4 @@
-### Maximum Subarray
+### Maximum Subarray (Kadane's algorithm)
 
 ![](https://i.imgur.com/qC3oO3n.png)
 
