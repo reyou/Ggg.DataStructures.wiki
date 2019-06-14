@@ -48,6 +48,12 @@
 
 ![](https://i.imgur.com/GgPJEy2.png)
 
+### Merge two sorted Linked Lists to form a new Sorted Linked List
+
+![](https://i.imgur.com/YzjhBh2.png)
+
+![](https://i.imgur.com/50wcEUF.png)
+
 ### Palindrome Linked List
 
 ![](https://i.imgur.com/UvBsScF.png)
