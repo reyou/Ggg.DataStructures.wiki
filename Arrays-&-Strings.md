@@ -1,3 +1,9 @@
+### Merge Intervals
+
+![](https://i.imgur.com/SAGA5yo.png)
+
+![](https://i.imgur.com/Xl8XFSm.png)
+
 ### Maximum Subarray (Kadane's algorithm)
 
 ![](https://i.imgur.com/qC3oO3n.png)
