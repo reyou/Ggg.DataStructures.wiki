@@ -2,6 +2,8 @@
 
 ![](https://i.imgur.com/YXyOtZX.png)
 
+![](https://i.imgur.com/l37MUuV.png)
+
 ![](https://i.imgur.com/ROCQ5uz.png)
 
 ### Meeting Rooms II
