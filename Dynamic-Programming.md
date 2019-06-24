@@ -1,3 +1,8 @@
+### Top-down and bottom-up
+Top-down and bottom-up refer to two general approaches to dynamic programming. 
+**A top-down** solution starts with the **final result** and recursively breaks it down into subproblems.
+The **bottom-up method** does the opposite. It takes an iterative approach to solve the subproblems first and then works up to the desired solution.
+
 ### Overlapping Subproblems
 Overlapping sub-problems means that when you split your problem into sub-problems, you sometimes get the same
 subproblem multiple times. With the Fibonacci example, if we want to compute `fib(5)`, we need to compute `fib(4)` and
