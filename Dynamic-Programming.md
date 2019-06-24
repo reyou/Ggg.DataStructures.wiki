@@ -1,5 +1,31 @@
+### Overlapping Subproblems
+Overlapping sub-problems means that when you split your problem into sub-problems, you sometimes get the same
+subproblem multiple times. With the Fibonacci example, if we want to compute `fib(5)`, we need to compute `fib(4)` and
+`fib(3)`. However, to compute `fib(4)`, we need to compute `fib(3)` again. 
+
+This is a **wasted effort**, since we’ve already computed the value of `fib(3)`.
+Dynamic programming relies on overlapping sub-problems, because it uses memory to save the values that have already
+been computed to avoid computing them again. The more overlap there is, the more computational time is saved.
+
+### Optimal Substructure
+
+Optimal substructure requires that you can solve a problem based on the solutions of sub-problems. For example, if you
+want to calculate the 5th Fibonacci number, it can be solved by computing `fib(5) = fib(4) + fib(3)`. It is not necessary to know any more information other than the solutions of those two sub-problems, in order to get the solution.
+
+A useful way to think about optimal substructure is **whether a problem can be easily solved recursively**. 
+Recursive solutions inherently solve a problem by breaking it down into smaller sub-problems. 
+
+**If you can solve a problem recursively, it most likely has an optimal substructure**.
+
 ### Recursion
-**Recursion is the key to understanding dynamic programming**. Dynamic programming involves **breaking problems down into smaller subproblems**. If you struggle with recursion, work on it before attempting to do dynamic programming.
+**Recursion is the key to understanding dynamic programming**. Dynamic programming involves **breaking problems down into smaller sub-problems**. If you struggle with recursion, work on it before attempting to do dynamic programming.
+
+Generally speaking, dynamic programming is the technique of **storing repeated computations in memory**, rather than recomputing them every time you need them. The ultimate goal of this process is to **improve runtime**. Dynamic programming allows you to **use more space to take less time**.
+
+The following two characteristics are required of all problems that can be optimized using dynamic programming: 
+
+1. Optimal substructure 
+1. Overlapping sub-problems.
 
 ### Coin Change
 
