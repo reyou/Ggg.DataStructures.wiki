@@ -4,8 +4,12 @@ Top-down and bottom-up refer to two general approaches to dynamic programming.
 #### Top-Down Solution (Recursive)
 **A top-down** solution starts with the **final result** and recursively breaks it down into subproblems.
 
+![](https://i.imgur.com/0ISRSIU.png)
+
 #### Bottom-Up Solution (Iterative)
 The **bottom-up method** does the opposite. It takes an iterative approach to solve the subproblems first and then works up to the desired solution.
+
+![](https://i.imgur.com/N4sVbDa.png)
 
 ### Overlapping Subproblems
 Overlapping sub-problems means that when you split your problem into sub-problems, you sometimes get the same
