@@ -1,3 +1,6 @@
+### Recursion
+**Recursion is the key to understanding dynamic programming**. Dynamic programming involves **breaking problems down into smaller subproblems**. If you struggle with recursion, work on it before attempting to do dynamic programming.
+
 ### Coin Change
 
 ![](https://i.imgur.com/KgIH00E.png)
