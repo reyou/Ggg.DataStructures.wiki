@@ -1,3 +1,6 @@
+### Intro
+if you need to find the **biggest/smallest/longest/shortest something**, you should write code that **goes through every possibility and then compares them** all to find the best one.
+
 ### Top-down and bottom-up
 Top-down and bottom-up refer to two general approaches to dynamic programming. 
 
