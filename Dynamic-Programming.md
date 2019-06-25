@@ -1,8 +1,14 @@
 ### Square Sub-matrix
+![](https://i.imgur.com/qVvdbCH.png)
 
 #### Brute force solution
-![](https://i.imgur.com/qVvdbCH.png)
 ![](https://i.imgur.com/zR4XKef.png)
+
+#### Top-down approach
+![](https://i.imgur.com/2ck43F7.png)
+
+#### Bottom-up approach
+![](https://i.imgur.com/Utf0Hsc.png)
 
 ### Intro
 if you need to find the **biggest/smallest/longest/shortest something**, you should write code that **goes through every possibility and then compares them** all to find the best one.
