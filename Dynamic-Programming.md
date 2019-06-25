@@ -1,3 +1,9 @@
+### Square Sub-matrix
+
+#### Brute force solution
+![](https://i.imgur.com/qVvdbCH.png)
+![](https://i.imgur.com/zR4XKef.png)
+
 ### Intro
 if you need to find the **biggest/smallest/longest/shortest something**, you should write code that **goes through every possibility and then compares them** all to find the best one.
 
