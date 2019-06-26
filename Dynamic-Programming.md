@@ -2,15 +2,18 @@
 
 ![](https://i.imgur.com/x6zHmo9.png)
 ![](https://i.imgur.com/kVyKvpJ.png)
-![](https://i.imgur.com/jsCnEbx.png)
-![](https://i.imgur.com/VwbMVgT.png)
 
 #### Naive brute force solution
+![](https://i.imgur.com/jsCnEbx.png)
 ![](https://i.imgur.com/m5OKPBI.png)
 
 #### Top-Down Cached (Memoization) approach
-
+![](https://i.imgur.com/VwbMVgT.png)
 ![](https://i.imgur.com/YCd8j8K.png)
+
+
+***
+
 
 ### Square Sub-matrix
 ![](https://i.imgur.com/qVvdbCH.png)
@@ -23,6 +26,8 @@
 
 #### Bottom-up approach
 ![](https://i.imgur.com/Utf0Hsc.png)
+
+***
 
 ### Intro
 if you need to find the **biggest/smallest/longest/shortest something**, you should write code that **goes through every possibility and then compares them** all to find the best one.
@@ -69,6 +74,8 @@ The following two characteristics are required of all problems that can be optim
 1. Optimal substructure 
 1. Overlapping sub-problems.
 
+***
+
 ### Coin Change
 
 ![](https://i.imgur.com/KgIH00E.png)
@@ -76,16 +83,22 @@ The following two characteristics are required of all problems that can be optim
 ![](https://i.imgur.com/6Qk48kt.png)
 ![](https://i.imgur.com/17pHuGd.png)
 
+***
+
 ### Longest Palindromic Substring
 
 ![](https://i.imgur.com/yD4d3KH.png)
 ![](https://i.imgur.com/iOfk4Sm.png)
+
+***
 
 ### Longest Common Subsequence Dynamic Programming 
 
 ![](https://i.imgur.com/NuqW0kH.png)
 
 ![](https://i.imgur.com/R6HnxVY.png)
+
+***
 
 ### Integer partition / Coin Change Problem (Algorithm) Dynamic Programming (Discrete Math)
 
