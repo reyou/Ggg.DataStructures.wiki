@@ -1,3 +1,12 @@
+### 0-1 Knapsack
+
+![](https://i.imgur.com/x6zHmo9.png)
+![](https://i.imgur.com/kVyKvpJ.png)
+![](https://i.imgur.com/jsCnEbx.png)
+
+#### Naive brute force solution
+![](https://i.imgur.com/m5OKPBI.png)
+
 ### Square Sub-matrix
 ![](https://i.imgur.com/qVvdbCH.png)
 
