@@ -70,7 +70,7 @@ The following two characteristics are required of all problems that can be optim
 ![](https://i.imgur.com/nQNV7L3.png)
 ![](https://i.imgur.com/6Qk48kt.png)
 ![](https://i.imgur.com/17pHuGd.png)
-
+![](https://i.imgur.com/VwbMVgT.png)
 
 ### Longest Palindromic Substring
 
