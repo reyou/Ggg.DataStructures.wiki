@@ -3,9 +3,14 @@
 ![](https://i.imgur.com/x6zHmo9.png)
 ![](https://i.imgur.com/kVyKvpJ.png)
 ![](https://i.imgur.com/jsCnEbx.png)
+![](https://i.imgur.com/VwbMVgT.png)
 
 #### Naive brute force solution
 ![](https://i.imgur.com/m5OKPBI.png)
+
+#### Top-Down Cached (Memoization) approach
+
+![](https://i.imgur.com/YCd8j8K.png)
 
 ### Square Sub-matrix
 ![](https://i.imgur.com/qVvdbCH.png)
@@ -70,7 +75,6 @@ The following two characteristics are required of all problems that can be optim
 ![](https://i.imgur.com/nQNV7L3.png)
 ![](https://i.imgur.com/6Qk48kt.png)
 ![](https://i.imgur.com/17pHuGd.png)
-![](https://i.imgur.com/VwbMVgT.png)
 
 ### Longest Palindromic Substring
 
