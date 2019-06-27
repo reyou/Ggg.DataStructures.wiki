@@ -106,3 +106,24 @@ The following two characteristics are required of all problems that can be optim
   * Url:	https://www.youtube.com/watch?v=ZaVM057DuzE
 
 ![](https://i.imgur.com/xJHjpGg.png)
+
+
+***
+
+### Equal Subset Sum Partition
+
+![](https://i.imgur.com/QUb4Kvw.png)
+
+#### Brute force solution
+
+![](https://i.imgur.com/rk9O8tI.png)
+
+#### Top-down DP with memoization
+
+![](https://i.imgur.com/2gJNfpZ.png)
+
+#### Bottom-up dynamic programming
+
+![](https://i.imgur.com/mJzRf1q.png)
+![](https://i.imgur.com/2qsuzjr.png)
+
