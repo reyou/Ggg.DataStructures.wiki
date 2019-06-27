@@ -11,6 +11,9 @@
 ![](https://i.imgur.com/VwbMVgT.png)
 ![](https://i.imgur.com/YCd8j8K.png)
 
+#### Bottom-Up Dynamic (Iterative) solution
+
+![](https://i.imgur.com/pUIWxX7.png)
 
 ***
 
