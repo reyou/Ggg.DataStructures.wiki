@@ -3,17 +3,21 @@
 ![](https://i.imgur.com/x6zHmo9.png)
 ![](https://i.imgur.com/kVyKvpJ.png)
 
-#### Naive brute force solution
+#### 1) Naive brute force solution
 ![](https://i.imgur.com/jsCnEbx.png)
 ![](https://i.imgur.com/m5OKPBI.png)
 
-#### Top-Down Cached (Memoization) approach
+#### 2) Top-Down Cached (Memoization) approach
 ![](https://i.imgur.com/VwbMVgT.png)
 ![](https://i.imgur.com/YCd8j8K.png)
 
-#### Bottom-Up Dynamic (Iterative) solution
+#### 3) Bottom-Up Dynamic (Iterative) solution
 
 ![](https://i.imgur.com/pUIWxX7.png)
+
+#### 4) Optimized bottom up solution with 1-D cache
+
+![](https://i.imgur.com/gpP4TO5.png)
 
 ***
 
