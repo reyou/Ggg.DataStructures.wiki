@@ -1,3 +1,16 @@
+### Target Sum
+
+![](https://i.imgur.com/H3fgwUA.png)
+
+#### 1) Naive brute force solution
+![](https://i.imgur.com/qLUy9d5.png)
+
+#### 2) Top down dynamic programming solution
+![](https://i.imgur.com/YxNHk1y.png)
+
+***
+
+
 ### 0-1 Knapsack
 
 ![](https://i.imgur.com/x6zHmo9.png)
