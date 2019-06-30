@@ -8,7 +8,9 @@
 #### 2) Top down dynamic programming solution
 ![](https://i.imgur.com/YxNHk1y.png)
 
-#### 3) 
+#### 3) Bottom-up dynamic solution
+
+![](https://i.imgur.com/PGqEGBr.png)
 
 ***
 
