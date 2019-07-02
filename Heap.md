@@ -1,3 +1,8 @@
+### Min-Heap vs Max-Heap
+
+![](https://i.imgur.com/wfYkl7O.png)
+![](https://i.imgur.com/95aLulh.png)
+
 ***
 * https://en.wikipedia.org/wiki/Heap_(data_structure)
 ***
