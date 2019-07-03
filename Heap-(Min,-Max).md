@@ -1,3 +1,8 @@
+### Kth Largest Element in an Array 
+![](https://i.imgur.com/z2IwxIY.png)
+![](https://i.imgur.com/cPnOXXE.png)
+![](https://i.imgur.com/fXKCCzx.png)
+
 ### Min-Heap vs Max-Heap
 
 ![](https://i.imgur.com/wfYkl7O.png)
