@@ -1,7 +1,10 @@
-### selection sort (keep selecting smallest)
+### selection sort (keep selecting smallest) O(n^2)
 1. First, **find the smallest item** in the array and exchange it with the first entry (itself if the first entry 1. is already the smallest).
 2.  Then, **find the next smallest item** and exchange it with the second entry.
 3. Continue in this way until the entire array is sorted.
+
+![](https://i.imgur.com/UXE4rxU.png)
+![](https://i.imgur.com/J31rxLI.png)
 
 ### insertion sort
 ### shellsort
