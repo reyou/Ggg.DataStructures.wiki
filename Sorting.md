@@ -6,7 +6,12 @@
 ![](https://i.imgur.com/UXE4rxU.png)
 ![](https://i.imgur.com/J31rxLI.png)
 
-### insertion sort
+### insertion sort O(n^2)
+Unlike that of selection sort, the running time of insertion sort **depends on the initial order of the items** in the input. For example, if the array is large and its entries are already in order (or nearly in order), then insertion sort is much, much faster than if the entries are randomly ordered or in reverse order.
+
+![](https://i.imgur.com/lkKc4mq.png)
+![](https://i.imgur.com/eswrmb0.png)
+
 ### shellsort
 ### mergesort
 ### quicksort
