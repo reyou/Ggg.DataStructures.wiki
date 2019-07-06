@@ -1,4 +1,8 @@
-### selection sort
+### selection sort (keep selecting smallest)
+1. First, **find the smallest item** in the array and exchange it with the first entry (itself if the first entry 1. is already the smallest).
+2.  Then, **find the next smallest item** and exchange it with the second entry.
+3. Continue in this way until the entire array is sorted.
+
 ### insertion sort
 ### shellsort
 ### mergesort
