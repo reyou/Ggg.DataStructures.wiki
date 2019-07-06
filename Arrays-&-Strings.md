@@ -1,17 +1,19 @@
-### Container With Most Water
+### String to Integer (atoi)
+![](https://i.imgur.com/C9nsvNI.png)
+![](https://i.imgur.com/vVyLaKz.png)
+![](https://i.imgur.com/9x7eFQS.png)
 
+### Container With Most Water
 ![](https://i.imgur.com/oUfVQBo.png)
 ![](https://i.imgur.com/t2Z6xk8.png)
 ![](https://i.imgur.com/y91SJOQ.png)
 
 ### Minimum Window Substring
-
 ![](https://i.imgur.com/SDHNuRU.png)
 ![](https://i.imgur.com/njmpiNO.png)
 ![](https://i.imgur.com/iyljvQr.png)
 
 ### Product of Array Except Self
-
 ![](https://i.imgur.com/LFapY0M.png)
 ![](https://i.imgur.com/rLZZn6d.png)
 
