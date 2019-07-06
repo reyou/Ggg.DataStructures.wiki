@@ -1,4 +1,16 @@
+### selection sort
+### insertion sort
+### shellsort
+### mergesort
+### quicksort
+### heapsort
+
+### Comparable
+
+![](https://i.imgur.com/fIOYw9g.png)
+
 ### Bubble Sort
+Bubble sort has a worst-case and average complexity of О(n2), where n is the number of items being sorted.
 
 ```
 var bubbleSortFun = function (arr) {
