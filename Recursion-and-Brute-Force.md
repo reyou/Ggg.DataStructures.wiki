@@ -1,3 +1,7 @@
+### Decode Ways
+![](https://i.imgur.com/mAmkOrf.png)
+![](https://i.imgur.com/h3HzqYx.png)
+
 ### Word Break
 
 ![](https://i.imgur.com/WwUD3YB.png)
