@@ -7,24 +7,18 @@
 ![](https://i.imgur.com/4NEb9vJ.png)
 ![](https://i.imgur.com/ucRAl7h.png)
 ![](https://i.imgur.com/3FFyS67.png)
-
+![](https://i.imgur.com/p4CdKA5.png)
 
 ### Insert Delete GetRandom O(1)
-
 ![](https://i.imgur.com/pJ9aO4p.png)
-
 ![](https://i.imgur.com/ggu4FXn.png)
 
 ### Unique Word Abbreviation
-
 ![](https://i.imgur.com/WGNgdFk.png)
-
 ![](https://i.imgur.com/JIKPEm8.png)
 
 ### Top K Frequent Elements
-
 ![](https://i.imgur.com/oUStxRY.png)
-
 ![](https://i.imgur.com/tc0R7LO.png)
 
 
