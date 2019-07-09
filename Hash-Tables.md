@@ -1,3 +1,14 @@
+### Max Points on a Line
+![](https://i.imgur.com/oHO5U4w.png)
+
+* Title:	Yu's Coding Garden : leetcode Question: Max Points on a Line
+  * Url:	http://yucoding.blogspot.com/2013/12/leetcode-question-max-points-on-line.html
+
+![](https://i.imgur.com/4NEb9vJ.png)
+![](https://i.imgur.com/ucRAl7h.png)
+![](https://i.imgur.com/3FFyS67.png)
+
+
 ### Insert Delete GetRandom O(1)
 
 ![](https://i.imgur.com/pJ9aO4p.png)
